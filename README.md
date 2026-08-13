@@ -9,7 +9,7 @@ Using a real-world dataset of **9,380+ raw event logs** (`user_events.csv`), the
 ---
 
 ## 🛠️ Tech Stack & Prerequisites
-* **Language:** Python 3.x
+* **Language:** Python
 * **Database:** MySQL / MariaDB (via XAMPP & phpMyAdmin)
 * **Libraries:** `pandas`, `pymysql`
 * **Development Environment:** PyCharm
