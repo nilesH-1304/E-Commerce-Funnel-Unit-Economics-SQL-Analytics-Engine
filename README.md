@@ -12,7 +12,7 @@ Using a real-world dataset of **9,380+ raw event logs** (`user_events.csv`), the
 * **Language:** Python 3.x
 * **Database:** MySQL / MariaDB (via XAMPP & phpMyAdmin)
 * **Libraries:** `pandas`, `pymysql`
-* **Development Environment:** PyCharm / VS Code
+* **Development Environment:** PyCharm
 
 ---
 
